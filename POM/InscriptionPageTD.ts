@@ -46,11 +46,11 @@ export class InscriptionPage {
   }
 
   async remplirFormulaire() {
-    await this.inputPrenom.fill('ladoovicc');
+    await this.inputPrenom.fill('clet');
     await this.inputNom.fill('ludovicc');
-    await this.inputEmail.fill('lidoviacc@gmail.com');
-    await this.inputPassword.fill('ludovicx');
-    await this.inputConfirmPassword.fill('ludovicx');
+    await this.inputEmail.fill('clet@gmail.com');
+    await this.inputPassword.fill('luedovicx');
+    await this.inputConfirmPassword.fill('luedovicx');
   }
 
   async cocherCheckbox() {
